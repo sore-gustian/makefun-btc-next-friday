@@ -4,7 +4,8 @@ Spot observed 2026-12-13 (CoinGecko): BTC $47,982, +0.7% on the day,
 +3.4% on the week, after a roughly 30% month-long decline from about
 $68k to a $47.3k low on 2026-12-09. The call: the washout has exhausted
 sellers, spot is basing, and thin holiday liquidity lets relief grind
-higher into next Friday (2026-12-18).
+higher into next Friday (2026-12-18). The gate caps the line at 160
+characters, so the number leads and the reason stays one clause deep.
 """
 
 import os
